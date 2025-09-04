@@ -1,0 +1,27 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtual environments ---
+venv/
+.venv/
+
+# --- Django ---
+db.sqlite3
+/staticfiles/
+/media/
+/*.log
+
+# --- Local settings & secrets ---
+.env
+*.env
+settings_local.py
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+
+# --- Extra for your project ---
+*.zip

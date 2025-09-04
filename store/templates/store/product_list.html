@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>General Store</title>
+</head>
+<body>
+    <h1>Welcome to General Store</h1>
+    <h2>Available Products</h2>
+    <ul>
+        {% for product in products %}
+            <li>
+                <strong>{{ product.name }}</strong><br>
+                Price: ₹{{ product.price }}<br>
+                Stock: {{ product.stock }}<br>
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" width="100">
+                {% endif %}
+                <p>{{ product.description }}</p>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
